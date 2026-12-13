@@ -1,16 +1,27 @@
-## Hi there 👋
+# 🐈‍⬛ Hellooo ! I'm Maria Eduarda!
 
-<!--
-**DuAlcantara/DuAlcantara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👾 Currently exploring the world of programming, learning new technologies and developing my logical thinking.
 
-Here are some ideas to get you started:
+🌸 This GitHub is where I'll share my exercises, projects and everything I learn along my journey as a developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🐾 A little about me
+
+- 🎓 Studying Analysis and Systems Development at FIAP.
+- 💫 Interested in programming and technology.
+- 💫 Always learning something new!
+
+### 🌠 Currently learning
+
+- Front end design engineering
+- Artificial Intelligence % Chatbot
+- Building Relational DataBase
+- Java
+- Python
+- Programming Logic
+
+---
+
+<p align="center">
+  <i>"Java's lover"</i> 🐾
+</p>
+
