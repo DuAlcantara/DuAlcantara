@@ -1,5 +1,13 @@
 # 🐈‍⬛ Hellooo ! I'm Maria Eduarda!
 
+<p align="center">
+  <img
+    src="./gatinho.jpg"
+    width="180"
+    alt="Meu gatinho"
+  />
+</p>
+
 👾 Currently exploring the world of programming, learning new technologies and developing my logical thinking.
 
 🌸 This GitHub is where I'll share my exercises, projects and everything I learn along my journey as a developer.
